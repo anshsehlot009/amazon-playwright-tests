@@ -1,0 +1,16 @@
+{
+  "name": "amazon-playwright-tests",
+  "version": "1.0.0",
+  "description": "Automated test cases for Amazon product search, add to cart, and price logging using Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:parallel": "playwright test --workers=2",
+    "test:headed": "playwright test --headed",
+    "test:lambdatest": "playwright test --config=playwright.lambdatest.config.js",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "dotenv": "^16.4.5"
+  }
+}
